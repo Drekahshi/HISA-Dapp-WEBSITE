@@ -16,58 +16,64 @@
     <div class="bg-animation" id="bgAnimation"></div>
     
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo-container">
-                <div class="logo-placeholder">
-                    <img src="HISA.jpg" alt="HISA Symbol" class="hisa-nav-logo">
-                </div>
-                <span class="logo-text">HISA PEOPLES CHAIN</span>
-            </div>
-            <div class="hamburger" id="hamburger" tabindex="0" aria-label="Open menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <div class="nav-menu" id="navMenu">
-                <a href="#home" class="nav-link active" data-page="home">Home</a>
-                
-                <!-- Projects Dropdown -->
-                <div class="nav-link projects-link" tabindex="0">
-                    Projects
-                    <span class="dropdown-arrow">&#9662;</span>
-                    <div class="dropdown-menu">
-                        <a href="jani.html">JANI</a>
-                        <a href="umoja.html">UMOJA</a>
-                        <a href="chat.html">CHAT</a>
-                        <a href="Hisa.html">HISA</a>
-                    </div>
-                </div>
-                
-                <!-- Whitepapers Dropdown -->
-                <div class="nav-link whitepapers-link" tabindex="0">
-                    Whitepapers
-                    <span class="dropdown-arrow">&#9662;</span>
-                    <div class="dropdown-menu">
-                        <a href="janiwpaper.html">JANI</a>
-                        <a href="umojawpaper.html">UMOJA</a>
-                        <a href="chatwpaper.html">CHAT</a>
-                        <a href="hisawpaper.html">HISA</a>
-                    </div>
-                </div>
-                
-                <!-- Apps Dropdown -->
-                <div class="nav-link apps-link" tabindex="0">
-                    Apps
-                    <span class="dropdown-arrow">&#9662;</span>
-                    <div class="dropdown-menu">
-                        <a href=" https://studio-one-beryl.vercel.app/">DAPP</a>
-                        
-                    </div>
-                </div>
-            </div>
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo-container">
+      <div class="logo-placeholder">
+        <img src="HISA.jpg" alt="HISA Symbol" class="hisa-nav-logo">
+      </div>
+      <span class="logo-text">HISA PEOPLES CHAIN</span>
+    </div>
+
+    <div class="hamburger" id="hamburger" tabindex="0" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active" data-page="home">Home</a>
+
+      <!-- Direct link for mobile/tablet to Projects section -->
+      <a href="#projects" class="nav-link" data-page="projects">Projects</a>
+
+      <!-- Projects Dropdown (kept for desktop) -->
+      <div class="nav-link projects-link" tabindex="0" aria-haspopup="true" aria-expanded="false">
+        Projects <span class="dropdown-arrow">&#9662;</span>
+        <div class="dropdown-menu">
+          <a href="jani.html">JANI</a>
+          <a href="umoja.html">UMOJA</a>
+          <a href="chat.html">CHAT</a>
+          <a href="Hisa.html">HISA</a>
         </div>
-    </nav>
+      </div>
+
+      <!-- Direct link for mobile/tablet to Whitepapers section -->
+      <a href="#whitepapers" class="nav-link" data-page="whitepapers">Whitepapers</a>
+
+      <!-- Whitepapers Dropdown -->
+      <div class="nav-link whitepapers-link" tabindex="0" aria-haspopup="true" aria-expanded="false">
+        Whitepapers <span class="dropdown-arrow">&#9662;</span>
+        <div class="dropdown-menu">
+          <a href="janiwpaper.html">JANI</a>
+          <a href="umojawpaper.html">UMOJA</a>
+          <a href="chatwpaper.html">CHAT</a>
+          <a href="hisawpaper.html">HISA</a>
+        </div>
+      </div>
+
+      <!-- Direct link for mobile/tablet to Apps section -->
+      <a href="#apps" class="nav-link" data-page="apps">Apps</a>
+
+      <!-- Apps Dropdown -->
+      <div class="nav-link apps-link" tabindex="0" aria-haspopup="true" aria-expanded="false">
+        Apps <span class="dropdown-arrow">&#9662;</span>
+        <div class="dropdown-menu">
+          <!-- fixed leading space removed and made to open in new tab -->
+          <a href="https://studio-one-beryl.vercel.app/" target="_blank" rel="noopener noreferrer">DAPP</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
 
     <!-- Main Content Container -->
     <main class="main-content">
@@ -714,5 +720,6 @@
     <!-- Removing the logo container and keeping only the chart -->
     <canvas id="tokenChart" width="400" height="300"></canvas>
 </div>
+
 
 
