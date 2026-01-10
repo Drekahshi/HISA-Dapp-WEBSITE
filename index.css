@@ -110,8 +110,8 @@ h1, h2, h3, h4 {
 }
 
 @keyframes rotate {
-  0% { transform: rotate(0deg);}
-  100% { transform: rotate(360deg);}
+  0% { transform: rotate(0deg);} 
+  100% { transform: rotate(360deg);} 
 }
 
 /* ===== NAVIGATION ===== */
@@ -126,7 +126,6 @@ h1, h2, h3, h4 {
   padding: 1rem 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
-
 
 .hisa-image-container {
     width: 800px;
@@ -150,10 +149,9 @@ h1, h2, h3, h4 {
 .hisa-image-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* or use 'contain' if you want full image */
+  object-fit: cover;
   display: block;
 }
-
 
 .hisa-logo {
     width: 100%;
@@ -261,7 +259,7 @@ h1, h2, h3, h4 {
   width: 28px;
   height: 4px;
   margin: 4px 0;
-  background: var(--accent-green, #27ae60);
+  background: var(--accent-green);
   border-radius: 2px;
   transition: 0.3s;
 }
@@ -1058,74 +1056,6 @@ h1, h2, h3, h4 {
   .hero-title { font-size: 3rem; }
   .token-dashboard { flex-direction: column; }
   .ai-grid { grid-template-columns: 1fr; }
-  
-
-}
-
-@media (max-width: 900px) {
-  .hamburger { display: flex; }
-  .nav-menu {
-    display: none;
-    flex-direction: column;
-    position: absolute;
-    top: 60px;
-    right: 10px;
-    background: #fff;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-    border-radius: 8px;
-    padding: 16px;
-    z-index: 1000;
-    min-width: 180px;
-    animation: fadeIn 0.3s;
-  }
-  .nav-menu.open { display: flex; }
-  .nav-link, .projects-link, .whitepapers-link, .apps-link { margin: 12px 0; }
-  .projects-link, .whitepapers-link, .apps-link { width: 100%; }
-  .dropdown-menu {
-    position: static;
-    box-shadow: none;
-    background: none;
-    margin-top: 0;
-    min-width: 0;
-    border-radius: 0;
-    padding-left: 16px;
-  }
-  .dropdown-menu a { padding-left: 0; }
-}
-
-@media (min-width: 901px) {
-  .nav-menu {
-    display: flex !important;
-    flex-direction: row;
-    position: static;
-    background: none;
-    box-shadow: none;
-    padding: 0;
-    min-width: 0;
-  }
-  .nav-link, .projects-link, .whitepapers-link, .apps-link { margin: 0 16px; }
-  .dropdown-menu {
-    position: absolute;
-    background: #fff;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-    border-radius: 8px;
-    margin-top: 8px;
-    min-width: 160px;
-    z-index: 1002;
-    flex-direction: column;
-    display: none;
-  }
-  .projects-link:hover .dropdown-menu,
-  .projects-link:focus .dropdown-menu,
-  .whitepapers-link:hover .dropdown-menu,
-  .whitepapers-link:focus .dropdown-menu,
-  .apps-link:hover .dropdown-menu,
-  .apps-link:focus .dropdown-menu,
-  .dropdown-menu.show { display: flex; }
-}
-@keyframes fadeIn {
-    from { opacity: 0; transform: translateY(-10px);}
-    to { opacity: 1; transform: translateY(0);}
 }
 
 /* ===== MODAL STYLES ===== */
@@ -1318,8 +1248,193 @@ h1, h2, h3, h4 {
   opacity: 0.8;
 }
 
-/* Modal Responsive Design */
-@media (max-width: 768px) {
+/* ===== MOBILE HAMBURGER MENU OPTIMIZATION ===== */
+@media (max-width: 900px) {
+  /* Hamburger button styling */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+    background: rgba(0, 200, 83, 0.1);
+    border-radius: 8px;
+    padding: 8px;
+    transition: var(--transition);
+    z-index: 1003;
+    border: 1px solid rgba(0, 200, 83, 0.3);
+  }
+
+  .hamburger:hover {
+    background: rgba(0, 200, 83, 0.2);
+    transform: scale(1.05);
+  }
+
+  .hamburger span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: var(--accent-green);
+    margin: 3px 0;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+  }
+
+  /* Animated X when menu is open */
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+
+  /* Mobile navigation menu */
+  .nav-menu {
+    display: none;
+    position: fixed;
+    top: 70px;
+    right: 16px;
+    width: 280px;
+    max-width: calc(100vw - 32px);
+    background: rgba(0, 18, 32, 0.98);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 200, 83, 0.2);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    z-index: 1002;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  /* Show menu when mobile-open class is added */
+  .nav-menu.mobile-open {
+    display: flex;
+    animation: slideDown 0.3s ease-out;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Navigation links in mobile menu */
+  .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    padding: 12px 16px;
+    border-radius: 8px;
+    transition: var(--transition);
+    width: 100%;
+    text-align: left;
+  }
+
+  .nav-link:hover {
+    background: rgba(0, 200, 83, 0.1);
+    color: var(--accent-green);
+  }
+
+  /* Dropdown parent items */
+  .projects-link,
+  .whitepapers-link,
+  .apps-link {
+    color: rgba(255, 255, 255, 0.9);
+    padding: 12px 16px;
+    border-radius: 8px;
+    transition: var(--transition);
+    width: 100%;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .projects-link:hover,
+  .whitepapers-link:hover,
+  .apps-link:hover {
+    background: rgba(0, 200, 83, 0.1);
+    color: var(--accent-green);
+  }
+
+  /* Dropdown arrow */
+  .dropdown-arrow {
+    margin-left: 8px;
+    font-size: 0.8em;
+    transition: transform 0.3s ease;
+  }
+
+  .projects-link.active .dropdown-arrow,
+  .whitepapers-link.active .dropdown-arrow,
+  .apps-link.active .dropdown-arrow {
+    transform: rotate(180deg);
+  }
+
+  /* Dropdown menu styling for mobile */
+  .dropdown-menu {
+    position: static;
+    display: none;
+    background: rgba(0, 200, 83, 0.05);
+    box-shadow: none;
+    border-radius: 8px;
+    margin: 4px 0 4px 16px;
+    padding: 8px;
+    border-left: 2px solid var(--accent-green);
+  }
+
+  .dropdown-menu.show {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.2s ease-out;
+  }
+
+  .dropdown-menu a {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 10px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: var(--transition);
+    font-size: 0.95rem;
+  }
+
+  .dropdown-menu a:hover {
+    background: rgba(0, 200, 83, 0.15);
+    color: var(--accent-green);
+    transform: translateX(4px);
+  }
+
+  /* Ensure nav container doesn't overflow */
+  .nav-container {
+    width: calc(100% - 32px);
+    padding: 0 16px;
+  }
+
+  /* Add overlay when menu is open */
+  body.menu-open::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1001;
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  /* Modal Responsive Design */
   .modal-content {
     width: 95%;
     margin: 10% auto;
@@ -1349,5 +1464,71 @@ h1, h2, h3, h4 {
   
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop view - ensure everything displays correctly */
+@media (min-width: 901px) {
+  .hamburger {
+    display: none !important;
+  }
+
+  .nav-menu {
+    display: flex !important;
+    flex-direction: row;
+    position: static;
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    width: auto;
+    gap: 2rem;
+  }
+
+  .nav-link,
+  .projects-link,
+  .whitepapers-link,
+  .apps-link {
+    padding: 0;
+    width: auto;
+  }
+
+  .dropdown-menu {
+    position: absolute;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    margin-top: 8px;
+    min-width: 180px;
+    padding: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .dropdown-menu a {
+    color: #333;
+  }
+
+  .dropdown-menu a:hover {
+    background: #f0f0f0;
+  }
+
+  .projects-link:hover .dropdown-menu,
+  .projects-link:focus .dropdown-menu,
+  .whitepapers-link:hover .dropdown-menu,
+  .whitepapers-link:focus .dropdown-menu,
+  .apps-link:hover .dropdown-menu,
+  .apps-link:focus .dropdown-menu,
+  .dropdown-menu.show { 
+    display: flex; 
+  }
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
