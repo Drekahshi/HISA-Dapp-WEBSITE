@@ -271,6 +271,52 @@ h1, h2, h3, h4 {
   display: inline-block;
 }
 
+/* Higher specificity for nav-link with dropdown classes */
+.nav-link.projects-link:active,
+.nav-link.projects-link.active,
+.nav-link.whitepapers-link:active,
+.nav-link.whitepapers-link.active,
+.nav-link.apps-link:active,
+.nav-link.apps-link.active,
+.projects-link:active,
+.projects-link.active,
+.whitepapers-link:active,
+.whitepapers-link.active,
+.apps-link:active,
+.apps-link.active {
+  color: var(--accent-green) !important;
+}
+
+.nav-link.projects-link:active::after,
+.nav-link.projects-link.active::after,
+.nav-link.whitepapers-link:active::after,
+.nav-link.whitepapers-link.active::after,
+.nav-link.apps-link:active::after,
+.nav-link.apps-link.active::after,
+.projects-link:active::after,
+.projects-link.active::after,
+.whitepapers-link:active::after,
+.whitepapers-link.active::after,
+.apps-link:active::after,
+.apps-link.active::after {
+  width: 100%;
+}
+
+/* Show green when dropdown has show class (for browsers that support :has) */
+@supports selector(:has(*)) {
+  .projects-link:has(.dropdown-menu.show),
+  .whitepapers-link:has(.dropdown-menu.show),
+  .apps-link:has(.dropdown-menu.show) {
+    color: var(--accent-green) !important;
+  }
+
+  .projects-link:has(.dropdown-menu.show)::after,
+  .whitepapers-link:has(.dropdown-menu.show)::after,
+  .apps-link:has(.dropdown-menu.show)::after {
+    width: 100%;
+  }
+}
+
 .dropdown-arrow {
   margin-left: 6px;
   font-size: 0.8em;
@@ -295,11 +341,19 @@ h1, h2, h3, h4 {
   color: #222;
   text-decoration: none;
   border-radius: 4px;
-  transition: background 0.2s;
+  transition: all 0.2s;
 }
 
 .dropdown-menu a:hover {
   background: #f0f0f0;
+  color: var(--accent-green);
+}
+
+.dropdown-menu a:active,
+.dropdown-menu a.active {
+  color: var(--accent-green);
+  font-weight: 600;
+  background: rgba(0, 200, 83, 0.1);
 }
 
 /* ===== HERO SECTION ===== */
@@ -1265,11 +1319,16 @@ h1, h2, h3, h4 {
     transition: var(--transition);
     z-index: 1003;
     border: 1px solid rgba(0, 200, 83, 0.3);
+    position: relative;
   }
 
   .hamburger:hover {
     background: rgba(0, 200, 83, 0.2);
     transform: scale(1.05);
+  }
+
+  .hamburger:active {
+    transform: scale(0.95);
   }
 
   .hamburger span {
@@ -1279,7 +1338,7 @@ h1, h2, h3, h4 {
     background: var(--accent-green);
     margin: 3px 0;
     border-radius: 3px;
-    transition: all 0.3s ease;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
   }
 
   /* Animated X when menu is open */
@@ -1313,11 +1372,14 @@ h1, h2, h3, h4 {
     z-index: 1002;
     flex-direction: column;
     gap: 4px;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
   }
 
-  /* Show menu when mobile-open class is added */
-  .nav-menu.mobile-open {
-    display: flex;
+  /* Show menu when mobile-open or open class is added */
+  .nav-menu.mobile-open,
+  .nav-menu.open {
+    display: flex !important;
     animation: slideDown 0.3s ease-out;
   }
 
@@ -1415,6 +1477,14 @@ h1, h2, h3, h4 {
     transform: translateX(4px);
   }
 
+  .dropdown-menu a:active,
+  .dropdown-menu a.active {
+    background: rgba(0, 200, 83, 0.25);
+    color: var(--accent-green);
+    font-weight: 600;
+    transform: translateX(4px);
+  }
+
   /* Ensure nav container doesn't overflow */
   .nav-container {
     width: calc(100% - 32px);
@@ -1506,10 +1576,19 @@ h1, h2, h3, h4 {
 
   .dropdown-menu a {
     color: #333;
+    transition: all 0.2s;
   }
 
   .dropdown-menu a:hover {
     background: #f0f0f0;
+    color: var(--accent-green);
+  }
+
+  .dropdown-menu a:active,
+  .dropdown-menu a.active {
+    color: var(--accent-green);
+    font-weight: 600;
+    background: rgba(0, 200, 83, 0.1);
   }
 
   .projects-link:hover .dropdown-menu,
@@ -1520,6 +1599,37 @@ h1, h2, h3, h4 {
   .apps-link:focus .dropdown-menu,
   .dropdown-menu.show { 
     display: flex; 
+  }
+
+  /* Show green text when hovering over parent link (desktop) - higher specificity */
+  .nav-link.projects-link:hover,
+  .nav-link.projects-link:focus,
+  .nav-link.whitepapers-link:hover,
+  .nav-link.whitepapers-link:focus,
+  .nav-link.apps-link:hover,
+  .nav-link.apps-link:focus,
+  .projects-link:hover,
+  .projects-link:focus,
+  .whitepapers-link:hover,
+  .whitepapers-link:focus,
+  .apps-link:hover,
+  .apps-link:focus {
+    color: var(--accent-green) !important;
+  }
+
+  .nav-link.projects-link:hover::after,
+  .nav-link.projects-link:focus::after,
+  .nav-link.whitepapers-link:hover::after,
+  .nav-link.whitepapers-link:focus::after,
+  .nav-link.apps-link:hover::after,
+  .nav-link.apps-link:focus::after,
+  .projects-link:hover::after,
+  .projects-link:focus::after,
+  .whitepapers-link:hover::after,
+  .whitepapers-link:focus::after,
+  .apps-link:hover::after,
+  .apps-link:focus::after {
+    width: 100%;
   }
 }
 

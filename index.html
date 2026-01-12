@@ -10,6 +10,61 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+      /* Force desktop-like navbar on mobile */
+      @media (max-width: 900px) {
+        .hamburger { display: none !important; }
+        .nav-menu {
+          display: flex !important;
+          flex-direction: row !important;
+          position: static !important;
+          background: transparent !important;
+          border: none !important;
+          box-shadow: none !important;
+          padding: 0 !important;
+          width: auto !important;
+          gap: 1.25rem !important;
+        }
+      }
+
+      /* Make dropdown arrows clearly clickable and green */
+      .dropdown-arrow {
+        color: var(--accent-green);
+        cursor: pointer;
+      }
+
+      /* Readable hover color on all backgrounds */
+      .nav-link:hover {
+        color: var(--accent-green);
+      }
+
+      /* Grey background when parent items are active (open) */
+      .projects-link.active,
+      .whitepapers-link.active,
+      .apps-link.active {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+      }
+
+      /* Subtle grey hover for parent items + keep arrow green */
+      .projects-link:hover,
+      .projects-link:focus-visible,
+      .whitepapers-link:hover,
+      .whitepapers-link:focus-visible,
+      .apps-link:hover,
+      .apps-link:focus-visible {
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--accent-green);
+      }
+      .projects-link:hover .dropdown-arrow,
+      .projects-link:focus-visible .dropdown-arrow,
+      .whitepapers-link:hover .dropdown-arrow,
+      .whitepapers-link:focus-visible .dropdown-arrow,
+      .apps-link:hover .dropdown-arrow,
+      .apps-link:focus-visible .dropdown-arrow {
+        color: var(--accent-green);
+      }
+    </style>
 </head>
 <body>
     <!-- Animated Background -->
@@ -25,15 +80,12 @@
       <span class="logo-text">HISA PEOPLES CHAIN</span>
     </div>
 
-    <div class="hamburger" id="hamburger" tabindex="0" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </div>
+    
 
     <div class="nav-menu" id="navMenu">
       <a href="#home" class="nav-link active" data-page="home">Home</a>
 
-      <!-- Direct link for mobile/tablet to Projects section -->
-      <a href="#projects" class="nav-link" data-page="projects">Projects</a>
+      
 
       <!-- Projects Dropdown (kept for desktop) -->
       <div class="nav-link projects-link" tabindex="0" aria-haspopup="true" aria-expanded="false">
@@ -46,8 +98,8 @@
         </div>
       </div>
 
-      <!-- Direct link for mobile/tablet to Whitepapers section -->
-      <a href="#whitepapers" class="nav-link" data-page="whitepapers">Whitepapers</a>
+      
+      
 
       <!-- Whitepapers Dropdown -->
       <div class="nav-link whitepapers-link" tabindex="0" aria-haspopup="true" aria-expanded="false">
@@ -57,11 +109,12 @@
           <a href="umojawpaper.html" class="nav-link">UMOJA</a>
           <a href="chatwpaper.html" class="nav-link">CHAT</a>
           <a href="hisawpaper.html" class="nav-link">HISA</a>
+          <a href="sdg.html" class="nav-link">SDG</a>
+          <a href="Economicmodel.html" class="nav-link">Economic Model</a>
+          <a href="roadmap.html" class="nav-link">Roadmap</a>
         </div>
       </div>
 
-      <!-- Direct link for mobile/tablet to Apps section -->
-      <a href="#apps" class="nav-link" data-page="apps">Apps</a>
 
       <!-- Apps Dropdown -->
       <div class="nav-link apps-link" tabindex="0" aria-haspopup="true" aria-expanded="false">
@@ -93,6 +146,412 @@
                             by transforming real-world value into liquid digital assets through 
                             AI-powered smart contracts, mental health integration, and sustainable development.
                         </p>
+                        
+                        <article class="hisa-content">
+                            <h2>🌍 HISA PEOPLES CHAIN</h2>
+                            <p class="subtitle"><em>A Holistic Vision for Africa's Digital Transformation</em></p>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🌐 The Big Picture: <em>Ubuntu Meets Distributed Ledger Technology</em></h2>
+                                <blockquote>
+                                    <p>HISA PEOPLES CHAIN is a <strong>grassroots movement</strong> powered by Hedera distributed Ledger a robust digital framework that will be used to connecting everyday Africans, <strong>agentic AI</strong> to address the 17 SDGs through <strong>action, ownership, and reward with focus on sustainability finance and ecotourism for prosperity for all</strong>. It entails</p>
+                                    <ul>
+                                        <li>🌳 <em>conservation database</em></li>
+                                        <li>🧠 <em>Telemedicine and economic inclusion and empowerment</em></li>
+                                        <li>🪢 <em>Cultural database</em></li>
+                                    </ul>
+                                    <p>This isn't just crypto. <strong>It's a people-powered digital economy</strong> that works on <strong>any device</strong>, even basic feature phones.</p>
+                                </blockquote>
+                                
+                                <blockquote>
+                                    <p><strong>"HISA" means Ownership</strong> in swahili</p>
+                                    <p>Giving Africans control over their data, culture, and financial future. We are solving real problems that people suffer through, achieving alleviation and elevation for all through Web3 onboarding, thanks to Hedera's accessible, enterprise-grade distributed technologies.</p>
+                                    
+                                    <h3>📊 Outlook: Africa 2025, Inflation & Conservation Finance</h3>
+                                </blockquote>
+                                
+                                <section>
+                                    <h3>🌍 Africa's Economic Outlook 2025</h3>
+                                    <ul>
+                                        <li>Growth projected at <strong>3.9%</strong> (up from 3.3% in 2024).</li>
+                                        <li>East Africa leads at <strong>5.9% growth</strong>, driven by Ethiopia, Rwanda, Tanzania, and Kenya.</li>
+                                        <li>Key risks: inflationary pressures, debt averaging <strong>60%+ of GDP</strong>, and <strong>USD 587 billion</strong> lost annually through financial leakages.</li>
+                                        <li>AfCFTA and domestic resource mobilization could unlock <strong>USD 1.43 trillion</strong>, strengthening sustainable growth.</li>
+                                    </ul>
+                                </section>
+                                
+                                <hr>
+                                
+                                <section>
+                                    <h3>💱 UMOJA: Tackling Inflation with Stability</h3>
+                                    <ul>
+                                        <li>Inflation remains a top challenge across Africa in 2025.</li>
+                                        <li>UMOJA provides a <strong>nature-backed and tokenized financial layer</strong> to hedge against inflationary shocks.</li>
+                                        <li>By anchoring assets in <strong>real value (commodities, tokenized securities, green bonds)</strong>, UMOJA helps protect households and SMEs from currency erosion.</li>
+                                        <li>Supports Africa's broader macroeconomic need for <strong>stable, predictable, and inclusive financial tools</strong>.</li>
+                                    </ul>
+                                </section>
+                                
+                                <hr>
+                                
+                                <section>
+                                    <h3>🌱 JANI: Conservation as an Economic Engine</h3>
+                                    <ul>
+                                        <li>Kenya's banking sector has already allocated <strong>KSh 250 billion</strong> (≈15% of its portfolio) to nature-positive ventures, with a target of <strong>30% by 2030</strong>.</li>
+                                        <li>The opportunity is vast: <strong>over KSh 19 trillion (~USD 130 billion)</strong> in untapped investments across agriculture, forestry, and environmental services.</li>
+                                        <li><strong>If Africa could tap just 1% of this annually (~KSh 190 billion / USD 1.3 billion), it would generate significant capital for conservation, rural livelihoods, and climate resilience.</strong></li>
+                                        <li>JANI leverages <strong>agentic AI + tokenization</strong> to channel capital into conservation, turning idle/degraded land into productive ecological assets.</li>
+                                        <li>Directly aligns with <strong>Kenya's banking green growth strategy</strong> and Africa's <strong>USD 194 billion annual sustainable finance gap</strong>.</li>
+                                    </ul>
+                                </section>
+                                
+                                <hr>
+                                
+                                <section>
+                                    <h3>🪙 HISA's Position</h3>
+                                    <p>Together, UMOJA and JANI embody the <strong>dual financial response</strong> Africa needs:</p>
+                                    <ul>
+                                        <li><strong>Stability against inflation (UMOJA)</strong></li>
+                                        <li><strong>Conservation-driven growth (JANI)</strong></li>
+                                    </ul>
+                                    <p>Even capturing <strong>1% of Africa's idle and nature-positive opportunity each year</strong> could close billions in financing gaps, proving the viability of a <strong>green dividend model</strong>.</p>
+                                    <p>HISA positions itself as a <strong>continental blueprint</strong>, bridging finance and sustainability while unlocking Africa's <strong>green dividend</strong> for inclusive and intergenerational prosperity.</p>
+                                </section>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🔑 Core Philosophy: <em>Ownership Through Action</em></h2>
+                                <blockquote>
+                                    <p>Everyday actions = Economic value.</p>
+                                </blockquote>
+                                <ul>
+                                    <li>📖 Share traditional stories</li>
+                                    <li>🌿 Plant trees</li>
+                                    <li>🧘 Support mental health</li>
+                                    <li>🛠️ Manage resources</li>
+                                </ul>
+                                <p>🧩 These become <strong>verified digital actions</strong> using agentic AI and Hedera smart contracts.</p>
+                                <p>🎯 <strong>Ownership is community-wide</strong>, not just individual.</p>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🧠 Technological Innovation: <em>Adaptive Verification Layer (AVL)</em></h2>
+                                <blockquote>
+                                    <p><strong>AVL</strong> combines multiple verification methods for both reliability and accessibility.</p>
+                                </blockquote>
+                                <ul>
+                                    <li>🤖 AI-powered confirmations</li>
+                                    <li>🧑🏾‍🤝‍🧑🏽 Community consensus</li>
+                                    <li>🔐 Cryptographic proof chains</li>
+                                    <li>🔁 Cross-validation for redundancy</li>
+                                </ul>
+                                <p>✅ Resilient, fault-tolerant, and scalable—even in low-connectivity areas.</p>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>💸 Economic Architecture: <em>Multi-Token Sustainability</em></h2>
+                                <blockquote>
+                                    <p><strong>IMPORTANT:</strong> Diversified token economy = long-term stability & reward pathways</p>
+                                </blockquote>
+                                <h3>🔹 Token Suite:</h3>
+                                <ul>
+                                    <li><strong>$HISA</strong> – Base token with anti-inflation design</li>
+                                    <li><strong>JANI</strong> – For environmental work</li>
+                                    <li><strong>UMOJA</strong> – Tokenized securities</li>
+                                    <li><strong>CULTURE</strong> – Traditional knowledge token</li>
+                                </ul>
+                                <h3>🛡️ Stability Features:</h3>
+                                <ul>
+                                    <li>Overcollateralized stablecoins</li>
+                                    <li>AMMs with agentic assistance</li>
+                                    <li>Reserve funds & graduated rewards</li>
+                                    <li>Community Treasury</li>
+                                </ul>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>📶 Inclusive Access: <em>Meeting People Where They Are</em></h2>
+                                <blockquote>
+                                    <p><strong>NOTE:</strong> 🌍 HISA serves <strong>100% of Africa</strong>, regardless of device type.</p>
+                                </blockquote>
+                                <ul>
+                                    <li>📱 <strong>Feature Phones (70%)</strong>
+                                        <ul>
+                                            <li>USSD codes, SMS, voice interface</li>
+                                        </ul>
+                                    </li>
+                                    <li>🤳 <strong>Smartphones (25%)</strong>
+                                        <ul>
+                                            <li>Progressive web apps, offline-first</li>
+                                        </ul>
+                                    </li>
+                                    <li>🏘️ <strong>Community Hubs (5%)</strong>
+                                        <ul>
+                                            <li>Solar-powered local stations for education, verification, and trade</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                
+                                <table>
+                                    <caption>SDG Impact Metrics</caption>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">SDG Impact Metric</th>
+                                            <th scope="col">Blockchain Operation</th>
+                                            <th scope="col">Verification Method</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td>Poverty reduction</td>
+                                            <td>Direct token payments</td>
+                                            <td>Smart contract payment records</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>Food security</td>
+                                            <td>Harvest tokenization</td>
+                                            <td>Supply chain tracking via HCS</td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>Health outcomes</td>
+                                            <td>Wellness tracking</td>
+                                            <td>Privacy-preserving ZK-proofs</td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>Education access</td>
+                                            <td>Cultural/financial literacy NFT credentials</td>
+                                            <td>NFT credential completion</td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>Gender equality</td>
+                                            <td>Women participation tracking</td>
+                                            <td>DAO voting records</td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>Water efficiency</td>
+                                            <td>IoT monitoring</td>
+                                            <td>Sensor data on Hedera</td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td>Clean energy</td>
+                                            <td>Research funding distribution</td>
+                                            <td>Smart contract milestones</td>
+                                        </tr>
+                                        <tr>
+                                            <td>8</td>
+                                            <td>Employment</td>
+                                            <td>Job creation tracking</td>
+                                            <td>Token compensation records</td>
+                                        </tr>
+                                        <tr>
+                                            <td>9</td>
+                                            <td>Innovation</td>
+                                            <td>Technology deployment</td>
+                                            <td>API integration logs</td>
+                                        </tr>
+                                        <tr>
+                                            <td>10</td>
+                                            <td>Inequality reduction</td>
+                                            <td>Quadratic voting</td>
+                                            <td>Smart contract voting patterns</td>
+                                        </tr>
+                                        <tr>
+                                            <td>11</td>
+                                            <td>Community development</td>
+                                            <td>DAO project funding</td>
+                                            <td>Treasury allocation records</td>
+                                        </tr>
+                                        <tr>
+                                            <td>12</td>
+                                            <td>Responsible production</td>
+                                            <td>Supply chain transparency</td>
+                                            <td>Immutable provenance records</td>
+                                        </tr>
+                                        <tr>
+                                            <td>13</td>
+                                            <td>Climate action</td>
+                                            <td>Carbon credit management</td>
+                                            <td>Tree survival verification</td>
+                                        </tr>
+                                        <tr>
+                                            <td>14</td>
+                                            <td>Ocean preservation</td>
+                                            <td>Research funding distribution</td>
+                                            <td>Academic grant disbursement</td>
+                                        </tr>
+                                        <tr>
+                                            <td>15</td>
+                                            <td>Biodiversity</td>
+                                            <td>Species tracking</td>
+                                            <td>Satellite + AI verification</td>
+                                        </tr>
+                                        <tr>
+                                            <td>16</td>
+                                            <td>Justice & institutions</td>
+                                            <td>Governance transparency</td>
+                                            <td>Public DAO records</td>
+                                        </tr>
+                                        <tr>
+                                            <td>17</td>
+                                            <td>Partnerships</td>
+                                            <td>Cross-ecosystem coordination</td>
+                                            <td>Inter-DAO collaboration logs</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🎭 Culture as Capital: <em>Preserving and Valuing African Heritage</em></h2>
+                                <blockquote>
+                                    <p>Culture is not just memory—it's economy.</p>
+                                </blockquote>
+                                <ul>
+                                    <li>💰 Tokenize traditional stories, crafts, and practices</li>
+                                    <li>🔐 Protect indigenous IP</li>
+                                    <li>🌍 Build a digital archive</li>
+                                    <li>🧓 Reward elders and knowledge holders</li>
+                                </ul>
+                                <p>🎨 Cultural preservation becomes a <strong>livelihood</strong>, not just legacy.</p>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>Governance: Blending Tech + Tradition</h2>
+                                <p>Our governance model fuses cutting-edge blockchain mechanics with time-tested African traditions of consensus-building.</p>
+                                <ul>
+                                    <li>🛡️ <strong>Multi-Sig + Community Voting</strong>
+                                        <p>Protocol upgrades and treasury decisions require both validator consensus (multi-sig) and open community voting. This prevents unilateral control while encouraging transparency.</p>
+                                    </li>
+                                    <li>🧓 <strong>Elder Councils for Cultural Stewardship</strong>
+                                        <p>Inspired by traditional African councils of elders, cultural and ethical questions are resolved by respected community representatives. This preserves heritage while ensuring trust in social decisions.</p>
+                                    </li>
+                                    <li>🗳️ <strong>Hybrid Governance = Innovation + Integrity</strong>
+                                        <p>The system balances the speed and efficiency of decentralized tech with the wisdom and legitimacy of tradition. This "two-legged" model protects against capture while grounding the ecosystem in African identity.</p>
+                                    </li>
+                                </ul>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🌐 The W.L. Gore Lattice Model in HISA</h2>
+                                <p>We adapt the <strong>W.L. Gore lattice model</strong>—a flat, non-hierarchical system where leadership emerges from expertise—for decentralized governance in the HISA ecosystem.</p>
+                                <ul>
+                                    <li><strong>No Central Bosses</strong>: Validators self-organize around initiatives, much like Gore's associates rally around projects.</li>
+                                    <li><strong>Peer Accountability</strong>: Influence comes from contribution and reliability, not titles.</li>
+                                    <li><strong>Dynamic Leadership</strong>: For each decision—whether in <strong>Umoja (prosperity + inflation solutions)</strong>, <strong>JANI (conservation validators)</strong>, or <strong>CHAT (cultural heritage)</strong>—leaders emerge naturally from the most engaged and knowledgeable validators.</li>
+                                    <li><strong>Collaboration at Scale</strong>: Just as Gore fostered innovation without rigid hierarchies, HISA ensures validators and communities can innovate across Africa's most urgent challenges without bottlenecks.</li>
+                                </ul>
+                                <p>👉 By merging the <strong>lattice model</strong> with <strong>African consensus traditions</strong>, HISA's DAO achieves both <strong>scalability</strong> and <strong>authenticity</strong>: a validator ecosystem that grows with innovation while staying rooted in community trust.</p>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🛠️ Risk Management: <em>Built to Withstand Stress</em></h2>
+                                <blockquote>
+                                    <p><strong>WARNING:</strong> HISA is <strong>antifragile</strong>—gets stronger with pressure.</p>
+                                </blockquote>
+                                <ul>
+                                    <li>🔁 Redundant tech systems</li>
+                                    <li>💱 Diversified reserves</li>
+                                    <li>📜 Proactive legal compliance</li>
+                                    <li>🧑🏾‍🤝‍🧑🏽 Community-led adaptation</li>
+                                </ul>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🌱 Real-World Impact Beyond Technology</h2>
+                                <ul>
+                                    <li>🌍 <strong>Environmental</strong> – Incentivized conservation</li>
+                                    <li>🎭 <strong>Cultural</strong> – Digital value for heritage</li>
+                                    <li>🧠 <strong>Health</strong> – Mental wellness rewards</li>
+                                    <li>💸 <strong>Economic</strong> – Tokenized local economies</li>
+                                </ul>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🔄 Network Effect: <em>Exponential Growth</em></h2>
+                                <blockquote>
+                                    <p>Each user = stronger system</p>
+                                    <p>Each action = more accurate verification</p>
+                                    <p>Each community = cultural resilience</p>
+                                </blockquote>
+                                <p>This is <strong>Ubuntu</strong> in code.</p>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🚀 Future Vision: <em>Africa's Digital Infrastructure</em></h2>
+                                <p>Not just a product—<strong>a platform</strong> for:</p>
+                                <ul>
+                                    <li>🌍 Scalable inclusion</li>
+                                    <li>🧠 Culture-aware automation</li>
+                                    <li>💡 Education via agentic AI</li>
+                                    <li>🔐 Trust-minimized economies</li>
+                                </ul>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🧭 Conclusion: <em>A New Paradigm</em></h2>
+                                <blockquote>
+                                    <p><strong>QUOTE:</strong> "Ubuntu meets blockchain: I am because we are, and we are because our systems are unbreakable."</p>
+                                </blockquote>
+                                <h3>🔑 HISA =</h3>
+                                <ul>
+                                    <li>Inclusive</li>
+                                    <li>Intelligent</li>
+                                    <li>Indigenous</li>
+                                    <li>Impactful</li>
+                                </ul>
+                            </section>
+                            
+                            <hr>
+                            
+                            <section>
+                                <h2>🧵 Key Takeaways</h2>
+                                <ul>
+                                    <li>✅ <strong>Holistic</strong>: Tech + Culture + Economics + Social Impact</li>
+                                    <li>📱 <strong>Accessible</strong>: Works on all devices</li>
+                                    <li>🧓 <strong>Preserves Culture</strong>: Pays for knowledge</li>
+                                    <li>💰 <strong>Multi-Token System</strong>: Stable, sustainable</li>
+                                    <li>🧑🏾‍🤝‍🧑🏽 <strong>Community-Governed</strong></li>
+                                    <li>🔄 <strong>Antifragile Design</strong></li>
+                                    <li>🌍 <strong>Real-World Results</strong></li>
+                                    <li>🕸️ <strong>Network Effect</strong></li>
+                                    <li>🛠️ <strong>Built for the Future</strong></li>
+                                </ul>
+                            </section>
+                        </article>
                         <div class="hero-stats">
                             <div class="stat-item">
                                 <div class="stat-number" data-target="350">0</div>
@@ -108,8 +567,8 @@
                             </div>
                         </div>
                         <div class="cta-buttons">
-                            <button class="btn-primary" id="exploreEcosystemBtn"> TAAS unlocking liquidity</button>
-                            <button class="btn-secondary" id="viewWhitepapersBtn">RWA tokenization</button>
+                            <button type="button" class="btn-primary" id="exploreEcosystemBtn"> TAAS unlocking liquidity</button>
+                            <button type="button" class="btn-secondary" id="viewWhitepapersBtn">RWA tokenization</button>
                         </div>
                     </div>
                     <!-- In the hero section (Tokenization as a Service area) -->
@@ -406,6 +865,39 @@
                         </div>
                         <a href="hisawpaper.html" class="btn-download">Read Whitepaper</a>
                     </div>
+                    
+                    <div class="whitepaper-card">
+                        <div class="paper-icon">🌍</div>
+                        <h3>SDG Impact Framework</h3>
+                        <p>Comprehensive framework for achieving all 17 UN Sustainable Development Goals through blockchain technology and community engagement.</p>
+                        <div class="paper-meta">
+                            <span class="paper-date">March 2025</span>
+                            <span class="paper-pages">Comprehensive</span>
+                        </div>
+                        <a href="sdg.html" class="btn-download">Read Documentation</a>
+                    </div>
+                    
+                    <div class="whitepaper-card">
+                        <div class="paper-icon">💹</div>
+                        <h3>Economic Model</h3>
+                        <p>Detailed economic architecture, tokenomics, and financial sustainability model for the HISA ecosystem.</p>
+                        <div class="paper-meta">
+                            <span class="paper-date">March 2025</span>
+                            <span class="paper-pages">Comprehensive</span>
+                        </div>
+                        <a href="Economicmodel.html" class="btn-download">Read Documentation</a>
+                    </div>
+                    
+                    <div class="whitepaper-card">
+                        <div class="paper-icon">🗺️</div>
+                        <h3>Ecosystem Roadmap</h3>
+                        <p>Strategic roadmap outlining the phased development, expansion, and long-term vision for the HISA ecosystem transformation.</p>
+                        <div class="paper-meta">
+                            <span class="paper-date">March 2025</span>
+                            <span class="paper-pages">Comprehensive</span>
+                        </div>
+                        <a href="roadmap.html" class="btn-download">Read Roadmap</a>
+                    </div>
                 </div>
                 
                 <div class="documentation-section">
@@ -448,8 +940,8 @@
                         </div>
                         <div class="app-status available">Available</div>
                         <div class="download-buttons">
-                            <button class="btn-download">Download APK</button>
-                            <button class="btn-download secondary">iOS (Soon)</button>
+                            <button type="button" class="btn-download">Download APK</button>
+                            <button type="button" class="btn-download secondary">iOS (Soon)</button>
                         </div>
                     </div>
                     
@@ -463,7 +955,7 @@
                             <span class="feature">Analytics</span>
                         </div>
                         <div class="app-status available">Available</div>
-                        <button class="btn-launch">Launch App</button>
+                        <button type="button" class="btn-launch">Launch App</button>
                     </div>
                     
                     <div class="app-card">
@@ -476,7 +968,7 @@
                             <span class="feature">Reward Integration</span>
                         </div>
                         <div class="app-status beta">Beta</div>
-                        <button class="btn-launch">Request Access</button>
+                        <button type="button" class="btn-launch">Request Access</button>
                     </div>
                     
                     <div class="app-card">
@@ -489,7 +981,7 @@
                             <span class="feature">Instant Rewards</span>
                         </div>
                         <div class="app-status coming">Coming Soon</div>
-                        <button class="btn-notify">Notify Me</button>
+                        <button type="button" class="btn-notify">Notify Me</button>
                     </div>
                     
                     <div class="app-card">
@@ -502,7 +994,7 @@
                             <span class="feature">Cultural Exchange</span>
                         </div>
                         <div class="app-status coming">Coming Soon</div>
-                        <button class="btn-notify">Notify Me</button>
+                        <button type="button" class="btn-notify">Notify Me</button>
                     </div>
                     
                     <div class="app-card">
@@ -515,7 +1007,7 @@
                             <span class="feature">Compliance Tools</span>
                         </div>
                         <div class="app-status development">In Development</div>
-                        <button class="btn-contact">Contact Sales</button>
+                        <button type="button" class="btn-contact">Contact Sales</button>
                     </div>
                 </div>
                 
@@ -557,10 +1049,10 @@
                 </div>
                 <div class="footer-section">
                     <h3>Community</h3>
-                    <a href="#">Discord</a>
-                    <a href="#">Twitter</a>
-                    <a href="#">Telegram</a>
-                    <a href="#">GitHub</a>
+                    <a href="#" class="community-link" data-community="Discord">Discord</a>
+                    <a href="#" class="community-link" data-community="Twitter">Twitter</a>
+                    <a href="#" class="community-link" data-community="Telegram">Telegram</a>
+                    <a href="#" class="community-link" data-community="GitHub">GitHub</a>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -586,7 +1078,7 @@
                             <span class="paper-date">March 2025</span>
                             <span class="paper-pages">Comprehensive</span>
                         </div>
-                        <a href="janiwpaper.html" class="btn-download" target="_blank">Read Whitepaper</a>
+                        <a href="janiwpaper.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Whitepaper</a>
                     </div>
                     
                     <div class="whitepaper-card-modal">
@@ -597,7 +1089,7 @@
                             <span class="paper-date">February 2025</span>
                             <span class="paper-pages">Comprehensive</span>
                         </div>
-                        <a href="umojawpaper.html" class="btn-download" target="_blank">Read Whitepaper</a>
+                        <a href="umojawpaper.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Whitepaper</a>
                     </div>
                     
                     <div class="whitepaper-card-modal">
@@ -608,7 +1100,7 @@
                             <span class="paper-date">January 2025</span>
                             <span class="paper-pages">Comprehensive</span>
                         </div>
-                        <a href="chatwpaper.html" class="btn-download" target="_blank">Read Whitepaper</a>
+                        <a href="chatwpaper.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Whitepaper</a>
                     </div>
                     
                     <div class="whitepaper-card-modal">
@@ -619,8 +1111,64 @@
                             <span class="paper-date">March 2025</span>
                             <span class="paper-pages">Comprehensive</span>
                         </div>
-                        <a href="hisawpaper.html" class="btn-download" target="_blank">Read Whitepaper</a>
+                        <a href="hisawpaper.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Whitepaper</a>
                     </div>
+                    
+                    <div class="whitepaper-card-modal">
+                        <div class="paper-icon">🌍</div>
+                        <h3>SDG Impact Framework</h3>
+                        <p>Comprehensive framework for achieving all 17 UN Sustainable Development Goals through blockchain technology and community engagement.</p>
+                        <div class="paper-meta">
+                            <span class="paper-date">March 2025</span>
+                            <span class="paper-pages">Comprehensive</span>
+                        </div>
+                        <a href="sdg.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Documentation</a>
+                    </div>
+                    
+                    <div class="whitepaper-card-modal">
+                        <div class="paper-icon">💹</div>
+                        <h3>Economic Model</h3>
+                        <p>Detailed economic architecture, tokenomics, and financial sustainability model for the HISA ecosystem.</p>
+                        <div class="paper-meta">
+                            <span class="paper-date">March 2025</span>
+                            <span class="paper-pages">Comprehensive</span>
+                        </div>
+                        <a href="Economicmodel.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Documentation</a>
+                    </div>
+                    
+                    <div class="whitepaper-card-modal">
+                        <div class="paper-icon">🗺️</div>
+                        <h3>Ecosystem Roadmap</h3>
+                        <p>Strategic roadmap outlining the phased development, expansion, and long-term vision for the HISA ecosystem transformation.</p>
+                        <div class="paper-meta">
+                            <span class="paper-date">March 2026</span>
+                            <span class="paper-pages">Comprehensive</span>
+                        </div>
+                        <a href="roadmap.html" class="btn-download" target="_blank" rel="noopener noreferrer">Read Roadmap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Coming Soon Modal -->
+    <div id="comingSoonModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🚀 Coming Soon</h2>
+                <span class="close" id="closeComingSoonModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 4rem; margin-bottom: 1rem;">⏳</div>
+                    <h3 style="color: var(--accent-green); margin-bottom: 1rem;">Community Features Coming Soon!</h3>
+                    <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                        We're working hard to bring you amazing community features. 
+                        Stay tuned for updates on our social media channels and website.
+                    </p>
+                    <p style="font-size: 0.95rem; color: var(--light-text); opacity: 0.8;">
+                        Thank you for your patience and support!
+                    </p>
                 </div>
             </div>
         </div>
@@ -642,25 +1190,25 @@
                                 <div class="ecosystem-icon">🌱</div>
                                 <h4>JANI Token</h4>
                                 <p>Environmental conservation and climate action verification</p>
-                                <a href="jani.html" class="ecosystem-link" target="_blank">Learn More</a>
+                                <a href="jani.html" class="ecosystem-link" target="_blank" rel="noopener noreferrer">Learn More</a>
                             </div>
                             <div class="ecosystem-item">
                                 <div class="ecosystem-icon">💰</div>
                                 <h4>UMOJA Token</h4>
                                 <p>Tokenized securities and financial inclusion</p>
-                                <a href="umoja.html" class="ecosystem-link" target="_blank">Learn More</a>
+                                <a href="umoja.html" class="ecosystem-link" target="_blank" rel="noopener noreferrer">Learn More</a>
                             </div>
                             <div class="ecosystem-item">
                                 <div class="ecosystem-icon">❤️</div>
                                 <h4>HISA Telemedicine</h4>
                                 <p>Mental wellness and healthcare access</p>
-                                <a href="Hisa.html" class="ecosystem-link" target="_blank">Learn More</a>
+                                <a href="Hisa.html" class="ecosystem-link" target="_blank" rel="noopener noreferrer">Learn More</a>
                             </div>
                             <div class="ecosystem-item">
                                 <div class="ecosystem-icon">🎭</div>
                                 <h4>CHAT Token</h4>
                                 <p>Preserving African heritage through NFTs</p>
-                                <a href="chat.html" class="ecosystem-link" target="_blank">Learn More</a>
+                                <a href="chat.html" class="ecosystem-link" target="_blank" rel="noopener noreferrer">Learn More</a>
                             </div>
                         </div>
                     </div>
